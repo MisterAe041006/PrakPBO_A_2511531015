@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SelfCheck P08",
+            "request": "launch",
+            "mainClass": "tools.SelfCheck",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "ShopApp - S1 sampai S6",
+            "request": "launch",
+            "mainClass": "shop.app.ShopApp",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Demo Fake Payment",
+            "request": "launch",
+            "mainClass": "shop.testdouble.FakeCheckoutDemo",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
